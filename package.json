@@ -1,0 +1,23 @@
+﻿{
+    "scripts":  {
+                    "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1",
+                    "dev":  "parcel index.html",
+                    "build":"parcel build index.html"
+                },
+    "description":  "",
+    "devDependencies":  {
+                            "parcel-bundler":  "^1.12.5"
+                        },
+    "version":  "1.0.0",
+    "author":  "",
+    "name":  "study-frontend",
+    "keywords":  [
+
+                 ],
+    "dependencies":  {
+                         "loadsh":  "^0.0.4",
+                         "lodash":  "^4.17.21"
+                     },
+    "main":  "index.js",
+    "license":  "ISC"
+}
